@@ -159,17 +159,14 @@ At this point, you can actually do the work to get the plugin working. This step
   };
 ```
 
-In other cases, you have to add a custom control to the map, like with <code>Leaflet.Coordinates</code>. To do this, simply bind a function (in this case <code>onMapReady</code>) to the <code>(leafletMapReady)</code> output binding, create the control, and add it to the map:
+In other cases, you have to add a custom control to the map, like with ```Leaflet.Coordinates```. To do this, simply bind a function (in this case ```onMapReady```) to the ```(leafletMapReady)``` output binding, create the control, and add it to the map:
 
-<pre class="code">
+```javascript
 onMapReady(map: L.Map) {
   L.control.coordinates({}).addTo(map);
 }
-</pre>
+```
 
 
-<h3>Every Plugin is Different</h3>
-Every plugin has its nuances, so it will take a little investigation to get each to work. But, the <a href="https://github.com/Asymmetrik/ngx-leaflet-tutorial-plugins">plugin tutorials project</a> provides several examples to get you started. If you have specific requests or questions, we monitor <a href="https://stackoverflow.com/questions/tagged/ngx-leaflet">the ngx-leaflet tag on Stack Overflow</a>. Otherwise, we welcome contributions on Github.
-
-<h3>Can we Help You?</h3>
-Feel free to <a href="/contact-us">contact us</a> if you think we can help your organization with Leaflet, Angular.io, or other technologies. Or, you can <a href="/careers">check out our opportunities</a> if you're interested in working with these technologies yourself at a great company.
+## Every Plugin is Different
+Every plugin has its nuances, so it will take a little investigation to get each to work. But, the [plugin tutorials project](https://github.com/Asymmetrik/ngx-leaflet-tutorial-plugins) provides several examples to get you started. If you have specific requests or questions, we monitor [the ngx-leaflet tag on Stack Overflow](https://stackoverflow.com/questions/tagged/ngx-leaflet). Otherwise, we welcome contributions on Github.
