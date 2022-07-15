@@ -1,5 +1,5 @@
 ## Download and Run a Tutorial
-If you just want to see a working example, you can find example [code on Github](a href="https://www.github.com/Asymmetrik/ngx-leaflet-tutorial-ngcli"). All you need to do is clone the repo, install the dependencies, and run the application using the following commands:
+If you just want to see a working example, you can find example [code on Github](https://www.github.com/Asymmetrik/ngx-leaflet-tutorial-ngcli). All you need to do is clone the repo, install the dependencies, and run the application using the following commands:
 
 ```
 # Clone the Repository
@@ -34,7 +34,7 @@ $ ng new ngx-leaflet-tutorial-ngcli
 $ cd ngx-leaflet-tutorial-ngcli
 ```
 
-Once you've created the project, run it using <code>ng serve</code>.
+Once you've created the project, run it using ```ng serve```.
 
 ```
 $ ng serve
@@ -93,7 +93,7 @@ For the map to render correctly, you have to add the Leaflet stylesheet to the A
 }
 ```
 
-And, if you want markers to show up correctly on your maps, you need to configure Angular CLI to expose the Leaflet assets to your application. To do this, make the following additional changes to <code>angular.json</code> under both the <code>"build"</code> and <code>"test"</code> sections:
+And, if you want markers to show up correctly on your maps, you need to configure Angular CLI to expose the Leaflet assets to your application. To do this, make the following additional changes to ```angular.json``` under both the ```"build"``` and ```"test"``` sections:
 
 ```javascript
 {
@@ -113,7 +113,7 @@ And, if you want markers to show up correctly on your maps, you need to configur
  
 
 ### Step 3: Create a Map!
-Now that all that setup is out of the way, you can get to the fun part. The next step is to add a map to the application. First, replace the contents of <code>src/app/app.component.html</code> with a single div containing the leaflet directive:
+Now that all that setup is out of the way, you can get to the fun part. The next step is to add a map to the application. First, replace the contents of ```src/app/app.component.html``` with a single div containing the leaflet directive:
 
 ```html
 <div class="map"
@@ -122,7 +122,7 @@ Now that all that setup is out of the way, you can get to the fun part. The next
 </div>
 ```
 
-Next, define the component to go with the template. In order to create a map, you need to provide a center point and an initial zoom level. And, since the map is pretty boring without any base layers, go ahead and provide one of those too. In <code>src/app/app.component.ts</code>:
+Next, define the component to go with the template. In order to create a map, you need to provide a center point and an initial zoom level. And, since the map is pretty boring without any base layers, go ahead and provide one of those too. In ```src/app/app.component.ts```:
 
 ```javascript
 import { Component } from '@angular/core';
@@ -150,7 +150,7 @@ export class AppComponent {
 
 The last thing you need to do to get this all working is to add some styles to make sure the map expands to fit the whole screen. It's actually pretty simple, but you need to modify two different stylesheets because some of the styles are local to the component and some are global to the application.
 
-First, style the app component so it expands to fit its entire container by adding the following to <code>src/app/app.component.scss</code>:
+First, style the app component so it expands to fit its entire container by adding the following to ```src/app/app.component.scss```:
 
 ```javascript
 .map {
@@ -159,7 +159,7 @@ First, style the app component so it expands to fit its entire container by addi
 }
 ```
 
-Second, add a global style to make the html and body elements full screen by modifying <code>src/styles.scss</code>:
+Second, add a global style to make the html and body elements full screen by modifying ```src/styles.scss```:
 
 <pre class="code">
 /* You can add global styles to this file, and also import other style files */
@@ -172,15 +172,15 @@ html, body {
 </strong>
 </pre>
 
-At this point, you should be able to run the application. Launch it with the <code>ng serve</code> command. Then, navigate to <a href="http://localhost:4200">http://localhost:4200</a>. You should see a map. Exciting, right?
+At this point, you should be able to run the application. Launch it with the ```ng serve``` command. Then, navigate to [http://localhost:4200](http://localhost:4200). You should see a map. Exciting, right?
 
-![Screenshot of full screen Leaflet map running in an Angular application](https://user-images.githubusercontent.com/480701/179266188-a8ddbcfe-1069-4a22-9ef7-2c67f26d4950.png)
+![Screenshot of full-screen Leaflet map running in an Angular application](https://user-images.githubusercontent.com/480701/179266188-a8ddbcfe-1069-4a22-9ef7-2c67f26d4950.png)
 
 
 ### Step 4: Adding stuff to the map
 Once you've got a map showing up in your application, you can start to do useful things with it. For this tutorial, you are going to display a popular Mt. Ranier climbing route on the map using a polyline and two markers. And, you're going to add a layers control so users can turn layers on and off and switch between map and satellite baselayers.
 
-In <code>src/app/app.component.ts</code>, create the new layers and the layers control object:
+In ```src/app/app.component.ts```, create the new layers and the layers control object:
 
 <pre class="code">
 import { Component } from '@angular/core';
@@ -267,7 +267,7 @@ export class AppComponent {
 }
 </pre>
 
-In <code>src/app/app.component.html</code>, add the binding for the layers control:
+In ```src/app/app.component.html```, add the binding for the layers control:
 
 <pre class="code">
 &lt;div class="map"
@@ -278,12 +278,12 @@ In <code>src/app/app.component.html</code>, add the binding for the layers contr
 
 At this point, you should see a path and a couple of markers on the map.
 
-<div><img style="display: block; margin: auto; border: lightgray 1px solid;" src="https://user-images.githubusercontent.com/480701/179266184-6b620131-2c7a-4aed-a026-406529b6ba7f.png" alt="screenshot of a full screen Leaflet map displaying markers and a polyline inside of an Angular application"/></div>
+![screenshot of a full screen Leaflet map displaying markers and a polyline inside of an Angular application](https://user-images.githubusercontent.com/480701/179266184-6b620131-2c7a-4aed-a026-406529b6ba7f.png)
 
-So, that's super awesome, and other than the boilerplate setup, it wasn't that difficult. But, what if you want to zoom and pan so that the user can actually see the route and the markers? It's actually pretty easy using the <code>fitBounds</code> function in leaflet. The next section demonstrates how.
+So, that's super awesome, and other than the boilerplate setup, it wasn't that difficult. But, what if you want to zoom and pan so that the user can actually see the route and the markers? It's actually pretty easy using the ```fitBounds``` function in leaflet. The next section demonstrates how.
 
 <h4>Step 5: Working with the map</h4>
-The ngx-leaflet plugin exposes some commonly used functionality (like <code>fitBounds</code>) through Angular input bindings. Alternatively, ngx-leaflet exposes a reference to the map instance using the <code>leafletMapReady</code> output binding. This way, you can do whatever you need to do to the map directly. Since the latter is more flexible, you should learn to use it first. All you need to do is define a callback function in <code>src/app/app.component.ts</code>:
+The ngx-leaflet plugin exposes some commonly used functionality (like ```fitBounds```) through Angular input bindings. Alternatively, ngx-leaflet exposes a reference to the map instance using the ```leafletMapReady``` output binding. This way, you can do whatever you need to do to the map directly. Since the latter is more flexible, you should learn to use it first. All you need to do is define a callback function in ```src/app/app.component.ts```:
 
 <pre class="code">
 import { Component } from '@angular/core';
@@ -309,7 +309,7 @@ export class AppComponent {
 }
 </pre>
 
-Next, add the <code>leafletMapReady</code> output binding to <code>src/app/app.component.html</code>:
+Next, add the ```leafletMapReady``` output binding to ```src/app/app.component.html```:
 
 <pre class="code">
 &lt;div class="map"
@@ -319,10 +319,10 @@ Next, add the <code>leafletMapReady</code> output binding to <code>src/app/app.c
      [leafletLayersControl]="layersControl"&gt;&lt;/div&gt;
 </pre>
 
-When the map is created, the ngx-leaflet directive calls <code>onMapReady</code> passing a reference to the map as an argument. The function used <code>map.fitBounds(...)</code> to zoom and center the map around a bounding box derived from the path. The result is a map that shows a popular climbing route from the Paradise parking area to the summit of Mt. Ranier.
+When the map is created, the ngx-leaflet directive calls ```onMapReady``` passing a reference to the map as an argument. The function used ```map.fitBounds(...)``` to zoom and center the map around a bounding box derived from the path. The result is a map that shows a popular climbing route from the Paradise parking area to the summit of Mt. Ranier.
 
-<div><img style="display: block; margin: auto; border: lightgray 1px solid;" src="https://user-images.githubusercontent.com/480701/179266179-cfb5647e-64d4-471f-a7f4-9084cac88433.png" alt="screenshot of a full screen Leaflet map displaying markers and a polyline zoomed and centered on the polyline inside of an Angular application"/></div>
+![screenshot of a full screen Leaflet map displaying markers and a polyline zoomed and centered on the polyline inside of an Angular application](https://user-images.githubusercontent.com/480701/179266179-cfb5647e-64d4-471f-a7f4-9084cac88433.png)
 
 ## Learn More
-This tutorial walked you through a lot of the basic functionality of the <code>@asymmetrik/ngx-leaflet</code> plugin. At Asymmetrik, we're working on more tutorials that show off some of the advanced functionality of ngx-leaflet, including how to extend the plugin, how to integrate with other bundling frameworks, and how to do some more advanced map interaction and configuration. In the interim, feel free to ask questions or report issues on the <a href="https://github.com/Asymmetrik/ngx-leaflet">ngx-leaflet Github project page</a>.
+This tutorial walked you through a lot of the basic functionality of the ```@asymmetrik/ngx-leaflet``` plugin. At Asymmetrik, we're working on more tutorials that show off some of the advanced functionality of ngx-leaflet, including how to extend the plugin, how to integrate with other bundling frameworks, and how to do some more advanced map interaction and configuration. In the interim, feel free to ask questions or report issues on the [ngx-leaflet Github project page](https://github.com/Asymmetrik/ngx-leaflet).
 
