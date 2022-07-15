@@ -30,7 +30,7 @@ At this point, you should be able to go to [http://localhost:4200](http://localh
 
 ![screenshot of the ngx-leaflet demo application](https://user-images.githubusercontent.com/480701/179283352-3a26da27-2370-4114-8b59-553125a4fa5b.png)
 
-## Check out the other extensions...
+## Plugins and Extensions
 In addition to the core library, there are several projects that extend ngx-leaflet to integrate other third-party Leaflet libraries. At the time of writing, these include:
 
 
