@@ -118,7 +118,7 @@ Now that all that setup is out of the way, you can get to the fun part. The next
 ```html
 <div class="map"
      leaflet
-     [leafletOptions]="options"
+     [leafletOptions]="options">
 </div>
 ```
 
@@ -152,7 +152,7 @@ The last thing you need to do to get this all working is to add some styles to m
 
 First, style the app component so it expands to fit its entire container by adding the following to ```src/app/app.component.scss```:
 
-```javascript
+```scss
 .map {
   height: 100%;
   padding: 0;
@@ -161,16 +161,14 @@ First, style the app component so it expands to fit its entire container by addi
 
 Second, add a global style to make the html and body elements full screen by modifying ```src/styles.scss```:
 
-<pre class="code">
+```scss
 /* You can add global styles to this file, and also import other style files */
-<strong>
 html, body {
   height: 100%;
   margin: 0;
   padding: 0;
 }
-</strong>
-</pre>
+```
 
 At this point, you should be able to run the application. Launch it with the ```ng serve``` command. Then, navigate to [http://localhost:4200](http://localhost:4200). You should see a map. Exciting, right?
 
@@ -182,10 +180,10 @@ Once you've got a map showing up in your application, you can start to do useful
 
 In ```src/app/app.component.ts```, create the new layers and the layers control object:
 
-<pre class="code">
+```javascript
 import { Component } from '@angular/core';
 
-import { <strong>icon,</strong> latLng, <strong>marker, polyline,</strong> tileLayer } from 'leaflet';</strong>
+import { icon, latLng, marker, polyline, tileLayer } from 'leaflet';
 
 @Component({
   selector: 'app-root',
@@ -194,7 +192,6 @@ import { <strong>icon,</strong> latLng, <strong>marker, polyline,</strong> tileL
 })
 export class AppComponent {
 
-<strong>
   // Define our base layers so we can reference them multiple times
   streetMaps = tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     detectRetina: true,
@@ -255,7 +252,6 @@ export class AppComponent {
       'Mt. Rainier Climb Route': this.route
     }
   };
-</strong>
 
   // Set the initial set of displayed layers (we could also use the leafletLayers input binding for this)
   options = {
@@ -265,16 +261,17 @@ export class AppComponent {
   };
 
 }
-</pre>
+```
 
 In ```src/app/app.component.html```, add the binding for the layers control:
 
-<pre class="code">
-&lt;div class="map"
+```html
+<div class="map"
   leaflet
   [leafletOptions]="options"
-  <strong>[leafletLayersControl]="layersControl"</strong>&gt;&lt;/div&gt;
-</pre>
+  [leafletLayersControl]="layersControl">
+</div>
+```
 
 At this point, you should see a path and a couple of markers on the map.
 
@@ -282,13 +279,13 @@ At this point, you should see a path and a couple of markers on the map.
 
 So, that's super awesome, and other than the boilerplate setup, it wasn't that difficult. But, what if you want to zoom and pan so that the user can actually see the route and the markers? It's actually pretty easy using the ```fitBounds``` function in leaflet. The next section demonstrates how.
 
-<h4>Step 5: Working with the map</h4>
+### Step 5: Working with the map
 The ngx-leaflet plugin exposes some commonly used functionality (like ```fitBounds```) through Angular input bindings. Alternatively, ngx-leaflet exposes a reference to the map instance using the ```leafletMapReady``` output binding. This way, you can do whatever you need to do to the map directly. Since the latter is more flexible, you should learn to use it first. All you need to do is define a callback function in ```src/app/app.component.ts```:
 
-<pre class="code">
+```javascript
 import { Component } from '@angular/core';
 
-import { icon, latLng, <strong>Map,</strong> marker, <strong>point,</strong> polyline, tileLayer } from 'leaflet';
+import { icon, latLng, Map, marker, point, polyline, tileLayer } from 'leaflet';
 
 @Component({
   selector: 'app-root',
@@ -297,7 +294,6 @@ import { icon, latLng, <strong>Map,</strong> marker, <strong>point,</strong> pol
 })
 export class AppComponent {
   ...
-<strong>
   onMapReady(map: Map) {
     map.fitBounds(this.route.getBounds(), {
       padding: point(24, 24),
@@ -305,19 +301,19 @@ export class AppComponent {
       animate: true
     });
   }
-</strong>
 }
-</pre>
+```
 
 Next, add the ```leafletMapReady``` output binding to ```src/app/app.component.html```:
 
-<pre class="code">
-&lt;div class="map"
+```html
+<div class="map"
      leaflet
-     <strong>(leafletMapReady)="onMapReady($event)"</strong>
+     (leafletMapReady)="onMapReady($event)"
      [leafletOptions]="options"
-     [leafletLayersControl]="layersControl"&gt;&lt;/div&gt;
-</pre>
+     [leafletLayersControl]="layersControl">
+</div>
+```
 
 When the map is created, the ngx-leaflet directive calls ```onMapReady``` passing a reference to the map as an argument. The function used ```map.fitBounds(...)``` to zoom and center the map around a bounding box derived from the path. The result is a map that shows a popular climbing route from the Paradise parking area to the summit of Mt. Ranier.
 
