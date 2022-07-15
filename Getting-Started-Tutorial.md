@@ -1,4 +1,4 @@
-## Download and Run a Tutorial
+## Download and Run the Tutorial
 If you just want to see a working example, you can find example [code on Github](https://www.github.com/Asymmetrik/ngx-leaflet-tutorial-ngcli). All you need to do is clone the repo, install the dependencies, and run the application using the following commands:
 
 ```
