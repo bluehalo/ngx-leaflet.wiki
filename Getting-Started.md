@@ -1,8 +1,3 @@
-![ngx-leaflet-ngcli-4](https://user-images.githubusercontent.com/480701/179266179-cfb5647e-64d4-471f-a7f4-9084cac88433.png)
-![ngx-leaflet-ngcli-3](https://user-images.githubusercontent.com/480701/179266184-6b620131-2c7a-4aed-a026-406529b6ba7f.png)
-![ngcli_welcomepage_ng9](https://user-images.githubusercontent.com/480701/179266187-1bbfa99d-f3d2-4a54-909a-57d0b9733bd3.png)
-![ngx-leaflet-ngcli-2](https://user-images.githubusercontent.com/480701/179266188-a8ddbcfe-1069-4a22-9ef7-2c67f26d4950.png)
-
 <strong>Updated 2022 - Supports Angular v14</strong>
 
 <h3>Getting Started Tutorial</h3>
