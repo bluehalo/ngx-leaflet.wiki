@@ -1,3 +1,8 @@
+![ngx-leaflet-ngcli-4](https://user-images.githubusercontent.com/480701/179266179-cfb5647e-64d4-471f-a7f4-9084cac88433.png)
+![ngx-leaflet-ngcli-3](https://user-images.githubusercontent.com/480701/179266184-6b620131-2c7a-4aed-a026-406529b6ba7f.png)
+![ngcli_welcomepage_ng9](https://user-images.githubusercontent.com/480701/179266187-1bbfa99d-f3d2-4a54-909a-57d0b9733bd3.png)
+![ngx-leaflet-ngcli-2](https://user-images.githubusercontent.com/480701/179266188-a8ddbcfe-1069-4a22-9ef7-2c67f26d4950.png)
+
 <strong>Updated 2022 - Supports Angular v14</strong>
 
 <h3>Getting Started Tutorial</h3>
@@ -44,7 +49,7 @@ $ ng serve
 
 To see the running site, hit the url: <a href="http://localhost:4200">http://localhost:4200</a>. You should see the welcome page:
 
-<div><img style="display: block; margin: auto; border: lightgray 1px solid;" src="https://asymmetrik.com/wp-content/uploads/2020/04/ngcli_welcomepage_ng9.png" alt="screenshot of the Angular CLI welcome page"/></div>
+<div><img style="display: block; margin: auto; border: lightgray 1px solid;" src="https://user-images.githubusercontent.com/480701/179266187-1bbfa99d-f3d2-4a54-909a-57d0b9733bd3.png" alt="screenshot of the Angular CLI welcome page"/></div>
 
 As you make changes to the code, @angular/cli rebuilds and redeploys the code automagically. If it gets out of sync, just kill the process and rerun <code>ng serve</code>. You can read more about @angular/cli <a href="https://github.com/angular/angular-cli">on their Github page</a>.
 
@@ -178,7 +183,7 @@ html, body {
 
 At this point, you should be able to run the application. Launch it with the <code>ng serve</code> command. Then, navigate to <a href="http://localhost:4200">http://localhost:4200</a>. You should see a map. Exciting, right?
 
-<div><img style="display: block; margin: auto; border: lightgray 1px solid;" src="https://asymmetrik.com/wp-content/uploads/2017/11/ngx-leaflet-ngcli-2.png" alt="screenshot of a full screen Leaflet map running in an Angular application"/></div>
+<div><img style="display: block; margin: auto; border: lightgray 1px solid;" src="https://user-images.githubusercontent.com/480701/179266188-a8ddbcfe-1069-4a22-9ef7-2c67f26d4950.png" alt="screenshot of a full screen Leaflet map running in an Angular application"/></div>
 
 
 <h4>Step 4: Adding stuff to the map</h4>
@@ -282,7 +287,7 @@ In <code>src/app/app.component.html</code>, add the binding for the layers contr
 
 At this point, you should see a path and a couple of markers on the map.
 
-<div><img style="display: block; margin: auto; border: lightgray 1px solid;" src="https://asymmetrik.com/wp-content/uploads/2017/11/ngx-leaflet-ngcli-3.png" alt="screenshot of a full screen Leaflet map displaying markers and a polyline inside of an Angular application"/></div>
+<div><img style="display: block; margin: auto; border: lightgray 1px solid;" src="https://user-images.githubusercontent.com/480701/179266184-6b620131-2c7a-4aed-a026-406529b6ba7f.png" alt="screenshot of a full screen Leaflet map displaying markers and a polyline inside of an Angular application"/></div>
 
 So, that's super awesome, and other than the boilerplate setup, it wasn't that difficult. But, what if you want to zoom and pan so that the user can actually see the route and the markers? It's actually pretty easy using the <code>fitBounds</code> function in leaflet. The next section demonstrates how.
 
@@ -325,7 +330,7 @@ Next, add the <code>leafletMapReady</code> output binding to <code>src/app/app.c
 
 When the map is created, the ngx-leaflet directive calls <code>onMapReady</code> passing a reference to the map as an argument. The function used <code>map.fitBounds(...)</code> to zoom and center the map around a bounding box derived from the path. The result is a map that shows a popular climbing route from the Paradise parking area to the summit of Mt. Ranier.
 
-<div><img style="display: block; margin: auto; border: lightgray 1px solid;" src="https://asymmetrik.com/wp-content/uploads/2017/11/ngx-leaflet-ngcli-4.png" alt="screenshot of a full screen Leaflet map displaying markers and a polyline zoomed and centered on the polyline inside of an Angular application"/></div>
+<div><img style="display: block; margin: auto; border: lightgray 1px solid;" src="https://user-images.githubusercontent.com/480701/179266179-cfb5647e-64d4-471f-a7f4-9084cac88433.png" alt="screenshot of a full screen Leaflet map displaying markers and a polyline zoomed and centered on the polyline inside of an Angular application"/></div>
 
 <h3>Learn More</h3>
 This tutorial walked you through a lot of the basic functionality of the <code>@asymmetrik/ngx-leaflet</code> plugin. At Asymmetrik, we're working on more tutorials that show off some of the advanced functionality of ngx-leaflet, including how to extend the plugin, how to integrate with other bundling frameworks, and how to do some more advanced map interaction and configuration. In the interim, feel free to ask questions or report issues on the <a href="https://github.com/Asymmetrik/ngx-leaflet">ngx-leaflet Github project page</a>.
