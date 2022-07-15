@@ -1,7 +1,7 @@
 <strong>Updated 2022 - Supports Angular v14</strong>
 
-<h3>Getting and Running this Tutorial</h3>
-If you just want to see a working example, you can find the <a href="https://www.github.com/Asymmetrik/ngx-leaflet-tutorial-ngcli">code for this tutorial on Github</a>. All you need to do is clone the repo, install the dependencies, and run the application using the following commands:
+<h3>Getting Started Tutorial</h3>
+If you just want to see a working example, you can find example <a href="https://www.github.com/Asymmetrik/ngx-leaflet-tutorial-ngcli">code on Github</a>. All you need to do is clone the repo, install the dependencies, and run the application using the following commands:
 
 <pre class="code">
 # Clone the Repository
@@ -54,9 +54,8 @@ As you make changes to the code, @angular/cli rebuilds and redeploys the code au
 
 <pre class="code">
 # From inside the project directory, add the dependencies using npm
-$ npm install leaflet@1
-$ npm install @types/leaflet@1
-$ npm install @asymmetrik/ngx-leaflet@7
+$ npm install leaflet @asymmetrik/ngx-leaflet
+$ npm install --save-dev @types/leaflet@1
 </pre>
 
 Note: @asymmetrik/ngx-leaflet@7 supports Angular.io v9. To use earlier versions of Angular.io, check the Changelog section of the README.
