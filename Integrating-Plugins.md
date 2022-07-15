@@ -10,26 +10,22 @@ In the [ngx-leaflet-tutorial-plugins project](https://github.com/Asymmetrik/ngx-
 ### Leaflet.Coordinates
 [Leaflet.Coordinates](https://github.com/MrMufflon/Leaflet.Coordinates) is a custom control that displays the coordinates of the mouse on the map. In addition, the user can drop markers at specific locations and see the coordinates of the position.
 
-![Leaflet.Coordinates displays the current mouse coordinates on the map](https://asymmetrik.com/wp-content/uploads/2018/01/coordinates_1.png)
-![68747470733a2f2f6173796d6d657472696b2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031382f30312f636f6f7264696e617465735f312e706e67](https://user-images.githubusercontent.com/480701/179303704-775a13ab-e1a7-48ca-ba31-562a79fd8ee6.png)
+![Leaflet.Coordinates displays the current mouse coordinates on the map](https://user-images.githubusercontent.com/480701/179303704-775a13ab-e1a7-48ca-ba31-562a79fd8ee6.png)
 
 ### Leaflet.Path.Transform
 [Leaflet.Path.Transform](https://github.com/w8r/Leaflet.Path.Transform) extends existing Leaflet functionality. It allows users to drag, rotate, and scale vector features on the map.
 
-![Leaflet.Path.Transform adds the ability to manipulate vector features on the map](https://asymmetrik.com/wp-content/uploads/2018/01/pathtransform_1.png)
-![68747470733a2f2f6173796d6d657472696b2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031382f30312f706174687472616e73666f726d5f312e706e67](https://user-images.githubusercontent.com/480701/179303703-aaba6669-f43f-4511-875c-096c84824223.png)
+![Leaflet.Path.Transform adds the ability to manipulate vector features on the map](https://user-images.githubusercontent.com/480701/179303703-aaba6669-f43f-4511-875c-096c84824223.png)
 
 ### Leaflet.TimeDimension
 [Leaflet.TimeDimension](https://github.com/socib/Leaflet.TimeDimension) is a really cool plugin that allows you to present time-based animated map features (e.g., time-based weather radar). And, it provides controls so the user can start and stop playback.
 
-![Leaflet.TimeDimension provides animated playback of map features](https://asymmetrik.com/wp-content/uploads/2018/01/timedimension_1.png)
-![68747470733a2f2f6173796d6d657472696b2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031382f30312f74696d6564696d656e73696f6e5f312e706e67](https://user-images.githubusercontent.com/480701/179303701-959254c3-fbae-4111-8a91-63e7eac51ed0.png)
+![Leaflet.TimeDimension provides animated playback of map features](https://user-images.githubusercontent.com/480701/179303701-959254c3-fbae-4111-8a91-63e7eac51ed0.png)
 
 ### heatmap.js
 [heatmap.js](https://www.patrick-wied.at/static/heatmapjs/) adds custom heatmap layers to Leaflet.
 
-![heatmap.js presents data as a heatmap overlay on top of the map](https://asymmetrik.com/wp-content/uploads/2018/01/heatmap_1.png)
-![68747470733a2f2f6173796d6d657472696b2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031382f30312f686561746d61705f312e706e67](https://user-images.githubusercontent.com/480701/179303700-df835fd3-0d60-473c-ab1c-df23b31a19fb.png)
+![heatmap.js presents data as a heatmap overlay on top of the map](https://user-images.githubusercontent.com/480701/179303700-df835fd3-0d60-473c-ab1c-df23b31a19fb.png)
 
 ## Working with Leaflet Plugins and Angular.io
 Leaflet plugins extend the functionality of Leaflet. Often, they add custom controls, layers, or utilities. Using Leaflet plugins outside of Angular is simple when Leaflet is exposed as the ```L``` variable. But, it gets more complicated with module systems (e.g., UMD, ES6 Modules, etc.), module bundlers (e.g., Webpack, Rollup, etc.), and Typescript. The rest of this article presents the general process of integrating Leaflet plugins into Angular CLI projects that use ngx-leaflet.
