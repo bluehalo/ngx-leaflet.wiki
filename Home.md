@@ -8,10 +8,11 @@ Leaflet has a huge library of third-party plugins, which include everything from
 ## Getting Started
 We've published the library to [npm under the name @asymmetrik/ngx-leaflet](https://www.npmjs.com/package/@asymmetrik/ngx-leaflet). The best way to get started is to check out the [Github page](https://github.com/Asymmetrik/ngx-leaflet), where you can read the docs, request help, or submit issues. In addition, you can clone the Git repo and run the demo to see it in action and play around with several examples. Just follow these instructions:
 
-### Prerequisites
+### Install Prerequisites
 - Install Git
 - Install NPM
 
+### Clone and Run the Demo
 Once you're good with the prerequisites, clone the repo and run the demo app:
 ```
 # Clone the Repository
