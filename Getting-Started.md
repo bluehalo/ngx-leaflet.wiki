@@ -1,6 +1,4 @@
-<strong>Updated 2020 - Supports Angular v9</strong>
-
-In our last <a href="https://asymmetrik.com/introducing-ngx-leaflet/">post</a>, we introduced @asymmetrik/ngx-leaflet - a compact and extensible library for integrating Leaflet maps into Angular.io applications. Now, we'll show you how you can integrate it into your @angular/cli projects.
+<strong>Updated 2022 - Supports Angular v14</strong>
 
 <h3>Getting and Running this Tutorial</h3>
 If you just want to see a working example, you can find the <a href="https://www.github.com/Asymmetrik/ngx-leaflet-tutorial-ngcli">code for this tutorial on Github</a>. All you need to do is clone the repo, install the dependencies, and run the application using the following commands:
