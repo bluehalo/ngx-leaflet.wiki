@@ -42,7 +42,7 @@ $ ng serve
 
 To see the running site, hit the URL: [http://localhost:4200](http://localhost:4200). You should see the welcome page:
 
-[Screenshot of the Angular CLI welcome page](https://user-images.githubusercontent.com/480701/179266187-1bbfa99d-f3d2-4a54-909a-57d0b9733bd3.png)
+![Screenshot of the Angular CLI welcome page](https://user-images.githubusercontent.com/480701/179266187-1bbfa99d-f3d2-4a54-909a-57d0b9733bd3.png)
 
 As you make changes to the code, @angular/cli rebuilds and redeploys the code automagically. If it gets out of sync, just kill the process and rerun ```ng serve```. You can read more about @angular/cli [on their GitHub](https://github.com/angular/angular-cli).
 
