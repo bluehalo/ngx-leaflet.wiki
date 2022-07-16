@@ -50,4 +50,4 @@ You can find ```@asymmetrik/ngx-leaflet-d3``` on [Github](https://github.com/Asy
 ![screenshot of the ngx-leaflet-d3 demo application](https://user-images.githubusercontent.com/480701/179283346-c3ae42b7-d406-4e19-85c1-d112664aaa6f.png)
 
 ## Want more?
-If you want to get started, you can check out [our tutorial](https://asymmetrik.com/ngx-leaflet-tutorial-angular-cli/) on using ngx-leaflet in Angular CLI projects.
+If you want to get started, you can check out [our tutorial](https://github.com/Asymmetrik/ngx-leaflet/wiki/Getting-Started-Tutorial) on using ngx-leaflet in Angular CLI projects.
