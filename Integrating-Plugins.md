@@ -1,11 +1,11 @@
 ## Introduction
 One of the awesome things about Leaflet is that it is extensible and customizable. There are hundreds of plugins that add custom layers, controls, and utilities. This is a large part of why Leaflet is so popular and why we built ngx-leaflet.
 
-We get a lot of questions about Leaflet plugin integration on [GitHub](https://github.com/Asymmetrik/ngx-leaflet/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22help+wanted%22) and [Stack Overflow](https://stackoverflow.com/questions/tagged/ngx-leaflet). Often, we'll include a ton of example code and configuration in the answers, but it isn't centrally located or easy to find. As a result, we made a [project on GitHub](https://github.com/Asymmetrik/ngx-leaflet-tutorial-plugins) as a central location for integration examples. This article provides an intro to the ngx-leaflet-tutorial-plugins project and describes the process of Leaflet plugin integration with ngx-leaflet.
+We get a lot of questions about Leaflet plugin integration on [GitHub](https://github.com/BlueHalo/ngx-leaflet/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22help+wanted%22) and [Stack Overflow](https://stackoverflow.com/questions/tagged/ngx-leaflet). Often, we'll include a ton of example code and configuration in the answers, but it isn't centrally located or easy to find. As a result, we made a [project on GitHub](https://github.com/BlueHalo/ngx-leaflet-tutorial-plugins) as a central location for integration examples. This article provides an intro to the ngx-leaflet-tutorial-plugins project and describes the process of Leaflet plugin integration with ngx-leaflet.
 
 
 ## Leaflet Plugin Integration Examples 
-In the [ngx-leaflet-tutorial-plugins project](https://github.com/Asymmetrik/ngx-leaflet-tutorial-plugins), you'll find several projects that show how to integrate ngx-leaflet with different Leaflet plugins. Each project has a working Angular CLI example as well as a README with instructions. The included projects are listed below. If we haven't covered the specific plugin you're interested in, you can still review this article and the example projects for helpful information.
+In the [ngx-leaflet-tutorial-plugins project](https://github.com/BlueHalo/ngx-leaflet-tutorial-plugins), you'll find several projects that show how to integrate ngx-leaflet with different Leaflet plugins. Each project has a working Angular CLI example as well as a README with instructions. The included projects are listed below. If we haven't covered the specific plugin you're interested in, you can still review this article and the example projects for helpful information.
 
 ### Leaflet.Coordinates
 [Leaflet.Coordinates](https://github.com/MrMufflon/Leaflet.Coordinates) is a custom control that displays the coordinates of the mouse on the map. In addition, the user can drop markers at specific locations and see the coordinates of the position.
@@ -169,4 +169,4 @@ onMapReady(map: L.Map) {
 
 
 ## Every Plugin is Different
-Every plugin has its nuances, so it will take a little investigation to get each to work. But, the [plugin tutorials project](https://github.com/Asymmetrik/ngx-leaflet-tutorial-plugins) provides several examples to get you started. If you have specific requests or questions, we monitor [the ngx-leaflet tag on Stack Overflow](https://stackoverflow.com/questions/tagged/ngx-leaflet). Otherwise, we welcome contributions on Github.
+Every plugin has its nuances, so it will take a little investigation to get each to work. But, the [plugin tutorials project](https://github.com/BlueHalo/ngx-leaflet-tutorial-plugins) provides several examples to get you started. If you have specific requests or questions, we monitor [the ngx-leaflet tag on Stack Overflow](https://stackoverflow.com/questions/tagged/ngx-leaflet). Otherwise, we welcome contributions on Github.
