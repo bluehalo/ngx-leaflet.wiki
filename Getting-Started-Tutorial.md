@@ -1,9 +1,9 @@
 ## Download and Run the Tutorial
-If you just want to see a working example, you can find example [code on Github](https://www.github.com/Asymmetrik/ngx-leaflet-tutorial-ngcli). All you need to do is clone the repo, install the dependencies, and run the application using the following commands:
+If you just want to see a working example, you can find example [code on Github](https://www.github.com/BlueHalo/ngx-leaflet-tutorial-ngcli). All you need to do is clone the repo, install the dependencies, and run the application using the following commands:
 
 ```
 # Clone the Repository
-$ git clone git@github.com:Asymmetrik/ngx-leaflet-tutorial-ngcli.git
+$ git clone git@github.com:BlueHalo/ngx-leaflet-tutorial-ngcli.git
 
 # Install @angular/cli
 $ npm install -g @angular/cli
@@ -20,7 +20,7 @@ For a complete walkthrough, read on! The following sections walk you through ins
 
 
 ## Using ngx-leaflet with Angular CLI
-The following walkthrough demonstrates how to create a new project, import and configure the @asymmetrik/ngx-leaflet plugin, and use the plugin to add maps. As previously mentioned, you can find the [code for this tutorial on GitHub](https://www.github.com/Asymmetrik/ngx-leaflet-tutorial-ngcli).
+The following walkthrough demonstrates how to create a new project, import and configure the @asymmetrik/ngx-leaflet plugin, and use the plugin to add maps. As previously mentioned, you can find the [code for this tutorial on GitHub](https://www.github.com/BlueHalo/ngx-leaflet-tutorial-ngcli).
 
 ### Step 1: Creating the @angular/cli Project
 The first step is to install @angular/cli and create a new project.
@@ -320,5 +320,5 @@ When the map is created, the ngx-leaflet directive calls ```onMapReady``` passin
 ![screenshot of a full screen Leaflet map displaying markers and a polyline zoomed and centered on the polyline inside of an Angular application](https://user-images.githubusercontent.com/480701/179266179-cfb5647e-64d4-471f-a7f4-9084cac88433.png)
 
 ## Learn More
-This tutorial walked you through a lot of the basic functionality of the ```@asymmetrik/ngx-leaflet``` plugin. At Asymmetrik, we're working on more tutorials that show off some of the advanced functionality of ngx-leaflet, including how to extend the plugin, how to integrate with other bundling frameworks, and how to do some more advanced map interaction and configuration. In the interim, feel free to ask questions or report issues on the [ngx-leaflet Github project page](https://github.com/Asymmetrik/ngx-leaflet).
+This tutorial walked you through a lot of the basic functionality of the ```@asymmetrik/ngx-leaflet``` plugin. At BlueHalo, we're working on more tutorials that show off some of the advanced functionality of ngx-leaflet, including how to extend the plugin, how to integrate with other bundling frameworks, and how to do some more advanced map interaction and configuration. In the interim, feel free to ask questions or report issues on the [ngx-leaflet Github project page](https://github.com/BlueHalo/ngx-leaflet).
 
