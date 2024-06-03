@@ -20,7 +20,7 @@ For a complete walkthrough, read on! The following sections walk you through ins
 
 
 ## Using ngx-leaflet with Angular CLI
-The following walkthrough demonstrates how to create a new project, import and configure the @asymmetrik/ngx-leaflet plugin, and use the plugin to add maps. As previously mentioned, you can find the [code for this tutorial on GitHub](https://www.github.com/BlueHalo/ngx-leaflet-tutorial-ngcli).
+The following walkthrough demonstrates how to create a new project, import and configure the @bluehalo/ngx-leaflet plugin, and use the plugin to add maps. As previously mentioned, you can find the [code for this tutorial on GitHub](https://www.github.com/BlueHalo/ngx-leaflet-tutorial-ngcli).
 
 ### Step 1: Creating the @angular/cli Project
 The first step is to install @angular/cli and create a new project.
@@ -48,22 +48,22 @@ As you make changes to the code, @angular/cli rebuilds and redeploys the code au
 
 
 ### Step 2: Install and configure the dependencies
-@asymmetrik/ngx-leaflet depends on [Leaflet](http://leafletjs.com/). Also, you'll need to import the [TypeScript Declaration File for Leaflet](https://www.npmjs.com/package/@types/leaflet) since @angular/cli leverages TypeScript.
+@bluehalo/ngx-leaflet depends on [Leaflet](http://leafletjs.com/). Also, you'll need to import the [TypeScript Declaration File for Leaflet](https://www.npmjs.com/package/@types/leaflet) since @angular/cli leverages TypeScript.
 
 ```
 # From inside the project directory, add the dependencies using npm
-$ npm install leaflet @asymmetrik/ngx-leaflet
+$ npm install leaflet @bluehalo/ngx-leaflet
 $ npm install --save-dev @types/leaflet@1
 ```
 
-Note: @asymmetrik/ngx-leaflet@7 supports Angular.io v9. To use earlier versions of Angular.io, check the Changelog section of the README.
+Note: @bluehalo/ngx-leaflet@18 supports Angular.io v18. To use earlier versions of Angular.io, check the CHANGES file.
 
 Once all the dependencies are installed, the next step is to add the ngx-leaflet module to the Angular project. To do this, add the ```LeafletModule``` to ```AppModule``` in ```src/app/app.module.ts``` as shown below:
 
 ```javascript
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
-import { LeafletModule } from '@asymmetrik/ngx-leaflet';
+import { LeafletModule } from '@bluehalo/ngx-leaflet';
 import { AppComponent } from './app.component';
 
 @NgModule({
@@ -320,5 +320,5 @@ When the map is created, the ngx-leaflet directive calls ```onMapReady``` passin
 ![screenshot of a full screen Leaflet map displaying markers and a polyline zoomed and centered on the polyline inside of an Angular application](https://user-images.githubusercontent.com/480701/179266179-cfb5647e-64d4-471f-a7f4-9084cac88433.png)
 
 ## Learn More
-This tutorial walked you through a lot of the basic functionality of the ```@asymmetrik/ngx-leaflet``` plugin. At BlueHalo, we're working on more tutorials that show off some of the advanced functionality of ngx-leaflet, including how to extend the plugin, how to integrate with other bundling frameworks, and how to do some more advanced map interaction and configuration. In the interim, feel free to ask questions or report issues on the [ngx-leaflet Github project page](https://github.com/BlueHalo/ngx-leaflet).
+This tutorial walked you through a lot of the basic functionality of the ```@bluehalo/ngx-leaflet``` plugin. At BlueHalo, we're working on more tutorials that show off some of the advanced functionality of ngx-leaflet, including how to extend the plugin, how to integrate with other bundling frameworks, and how to do some more advanced map interaction and configuration. In the interim, feel free to ask questions or report issues on the [ngx-leaflet Github project page](https://github.com/BlueHalo/ngx-leaflet).
 
