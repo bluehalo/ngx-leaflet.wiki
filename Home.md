@@ -1,3 +1,7 @@
+> ⚠️ **This wiki is deprecated.** Up-to-date documentation is now maintained in the
+> [`docs/` folder](https://github.com/bluehalo/ngx-leaflet/tree/master/docs) of the repository.
+> The content below may be outdated.
+
 ## Overview
 ```@asymmetrik/ngx-leaflet``` is a compact and extensible library for integrating [Leaflet](http://leafletjs.com) maps into [Angular.io](https://angular.io) applications. In this article, we introduce it and some of its features.
 

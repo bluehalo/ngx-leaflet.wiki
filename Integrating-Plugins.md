@@ -1,3 +1,7 @@
+> ⚠️ **This wiki is deprecated.** Up-to-date documentation is now maintained in the
+> [`docs/` folder](https://github.com/bluehalo/ngx-leaflet/tree/master/docs) of the repository.
+> The content below may be outdated.
+
 ## Introduction
 One of the awesome things about Leaflet is that it is extensible and customizable. There are hundreds of plugins that add custom layers, controls, and utilities. This is a large part of why Leaflet is so popular and why we built ngx-leaflet.
 

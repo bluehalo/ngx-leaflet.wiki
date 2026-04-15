@@ -1,3 +1,7 @@
+> ⚠️ **This wiki is deprecated.** Up-to-date documentation is now maintained in the
+> [`docs/` folder](https://github.com/bluehalo/ngx-leaflet/tree/master/docs) of the repository.
+> The content below may be outdated.
+
 ## Download and Run the Tutorial
 If you just want to see a working example, you can find example [code on Github](https://www.github.com/BlueHalo/ngx-leaflet-tutorial-ngcli). All you need to do is clone the repo, install the dependencies, and run the application using the following commands:
 
